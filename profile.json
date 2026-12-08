@@ -1,0 +1,50 @@
+{
+  "_about": "Hand-kept facts for the profile. Numbers (contributions, streaks, repos, stars, languages) are fetched by scripts/build.py and never typed here.",
+  "user": "Sayuj63",
+  "name": "Sayuj",
+  "initial": "S",
+  "tagline": "Full-stack dev shipping storefronts, web apps and AI agents from Mumbai.",
+  "tags": [["Shopify themes", "go"], ["Next.js apps", "lx"], ["AI agents", "x"], ["Quant research", "rd"]],
+  "site": {"label": "sayuj-dev.vercel.app", "url": "https://sayuj-dev.vercel.app"},
+  "links": [
+    {"id": "gh", "label": "GitHub", "handle": "@Sayuj63", "url": "https://github.com/Sayuj63", "tint": "x"},
+    {"id": "site", "label": "Portfolio", "handle": "sayuj-dev", "url": "https://sayuj-dev.vercel.app", "tint": "lx"},
+    {"id": "studio", "label": "Swytch Studio", "handle": "", "url": "https://swytch.studio", "tint": "rd"},
+    {"id": "lab", "label": "current-build", "handle": "", "url": "https://current-build.vercel.app", "tint": "go"}
+  ],
+  "whoami": {
+    "host": "sayuj@mumbai",
+    "line1": ["sayuj", "full-stack developer", "Navi Mumbai, India"],
+    "line2": "B.Tech CSE @ ITM Skills University. I build Shopify stores at Swytch Studio, Next.js apps, and AI agents.",
+    "now": [
+      "Blood Bridge: real-time blood stock for Mumbai on Cloudflare Workers",
+      "Mnemos: an agent with 3-layer long-term memory + MCP server",
+      "Alpha research on WorldQuant BRAIN"
+    ]
+  },
+  "ships": [
+    {"repo": "blood-bridge", "name": "Blood Bridge", "icon": "🩸", "status": "live", "tint": "yt",
+     "line": "Find and reserve compatible blood across Mumbai banks, with expiry-aware transfers and a WhatsApp bot.",
+     "chips": [["Cloudflare Workers", "rd"], ["D1", "lx"], ["MCP", "x"]],
+     "url": "https://blood-bridge.blood-bridge.workers.dev"},
+    {"repo": "mnemos", "name": "Mnemos", "icon": "🧠", "status": "open source", "tint": "x",
+     "line": "A LangGraph chat agent with 3-layer long-term memory and its own MCP memory server.",
+     "chips": [["LangGraph", "go"], ["Qdrant", "rd"], ["MCP", "lx"]],
+     "url": "https://github.com/Sayuj63/mnemos"},
+    {"repo": "handld", "name": "handld", "icon": "📮", "status": "live", "tint": "lx",
+     "line": "Change-request portal for Shopify clients: submit, track, get notified. RBAC + status workflows.",
+     "chips": [["Next.js", "x"], ["Postgres", "lx"], ["RBAC", "go"]],
+     "url": "https://changedesk.vercel.app"},
+    {"repo": "current-build", "name": "current-build", "icon": "✦", "status": "live", "tint": "go",
+     "line": "256 particles that are never destroyed. Ends by hashing your scroll into a SHA-256 sigil.",
+     "chips": [["WebGL", "rd"], ["No framework", "yt"], ["0 deps", "go"]],
+     "url": "https://current-build.vercel.app"}
+  ],
+  "more": [
+    {"name": "cifra", "url": "https://github.com/Sayuj63/cifra"},
+    {"name": "donna-voice-hermes", "url": "https://github.com/Sayuj63/donna-voice-hermes"},
+    {"name": "evidence-duel", "url": "https://github.com/Sayuj63/evidence-duel"},
+    {"name": "Int-store", "url": "https://github.com/Sayuj63/Int-store"},
+    {"name": "System-Design", "url": "https://github.com/Sayuj63/System-Design"}
+  ]
+}
